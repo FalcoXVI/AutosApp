@@ -49,35 +49,7 @@ class _QuizzPageState extends State<QuizzPage> {
                 },
               ),
 
-              // const SizedBox(height: 16),
-              // TextFormField(
-              //   controller: _carNameController,
-              //   decoration: const InputDecoration(
-              //     labelText: 'Ölwechsel-Datum',
-              //     border: OutlineInputBorder(),
-              //   ),
-              //   validator: (value) {
-              //     if (value == null || value.isEmpty) {
-              //       return 'Bitte ein Datum eingeben';
-              //     }
-              //     return null;
-              //   },
-              // ),
-              //
-              // const SizedBox(height: 16),
-              // TextFormField(
-              //   controller: _carNameController,
-              //   decoration: const InputDecoration(
-              //     labelText: 'Ölwechsel-Kilometerstand',
-              //     border: OutlineInputBorder(),
-              //   ),
-              //   validator: (value) {
-              //     if (value == null || value.isEmpty) {
-              //       return 'Bitte einen Kilometerstand eingeben';
-              //     }
-              //     return null;
-              //   },
-              // ),
+
 
               const SizedBox(height: 20),
               ElevatedButton(
