@@ -2,10 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:flutter4life/screens/create_card_screen.dart';
 import 'package:flutter4life/screens/edit_card_screen.dart';
 import 'package:flutter4life/widgets/list_view_card.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Supabase.initialize(
+    url: 'https://qnwoutdxczehbxpxyuhg.supabase.co',
+    anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFud291dGR4Y3plaGJ4cHh5dWhnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzAwMzYyODMsImV4cCI6MjA4NTYxMjI4M30.MG2IgsqAkjT7NeHI_ygY4Zy9v_GnS09F8R8jWaIDr8Y',
+  );
   runApp(StartApp());
 }
+final su = Supabase.instance.client;
 
 class StartApp extends StatelessWidget{
   Widget build(BuildContext context){
